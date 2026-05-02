@@ -1,0 +1,9 @@
+.view { padding: 24px; }
+.heading { font-size: 1.5rem; margin-bottom: 24px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; margin-bottom: 24px; }
+.card { background: var(--color-surface); border-radius: var(--radius-card); padding: 20px; display: flex; flex-direction: column; gap: 8px; }
+.label { font-size: 0.75rem; color: var(--color-text-secondary); text-transform: uppercase; letter-spacing: 0.05em; }
+.value { font-size: 1.5rem; font-weight: 600; color: var(--color-accent); }
+.obligation { background: var(--color-surface); border-radius: var(--radius-card); padding: 20px; display: flex; flex-direction: column; gap: 6px; max-width: 360px; }
+.obligationType { font-size: 1rem; font-weight: 500; }
+.obligationDate { font-size: 0.875rem; color: var(--color-text-secondary); }
