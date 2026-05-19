@@ -1,0 +1,33 @@
+.sidebar {
+  width: 200px;
+  background: var(--color-surface);
+  display: flex;
+  flex-direction: column;
+  padding: 16px 8px;
+  gap: 4px;
+  min-height: 100vh;
+  flex-shrink: 0;
+}
+
+.brand {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--color-accent);
+  padding: 8px 12px 20px;
+}
+
+.item {
+  background: none;
+  border: none;
+  color: var(--color-text-secondary);
+  padding: 10px 12px;
+  border-radius: var(--radius-tile);
+  cursor: pointer;
+  text-align: left;
+  font-size: 0.9rem;
+  transition: background 0.1s, color 0.1s;
+}
+
+.item:hover { background: var(--color-surface-inset); color: var(--color-text-primary); }
+
+.active { background: var(--color-surface-inset); color: var(--color-accent); font-weight: 500; }
