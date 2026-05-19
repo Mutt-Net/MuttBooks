@@ -1,0 +1,47 @@
+.view { padding: 24px; }
+
+.heading { font-size: 1.5rem; margin-bottom: 24px; }
+
+.empty { color: var(--color-text-secondary); }
+
+.list { display: flex; flex-direction: column; gap: 8px; }
+
+.row {
+  background: var(--color-surface);
+  border-radius: var(--radius-tile);
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.meta { flex: 1; display: flex; flex-direction: column; gap: 4px; }
+
+.client { font-weight: 500; }
+
+.date { font-size: 0.8rem; color: var(--color-text-secondary); }
+
+.amount { font-weight: 600; min-width: 80px; text-align: right; }
+
+.badge {
+  font-size: 0.75rem;
+  padding: 3px 10px;
+  border-radius: 20px;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.draft   { background: var(--color-surface-inset); color: var(--color-text-secondary); }
+.sent    { background: #1c3a5e; color: #4dabf7; }
+.paid    { background: #1c3a2a; color: var(--color-success); }
+.overdue { background: #3a1c1c; color: var(--color-critical); }
+
+.action {
+  background: var(--color-surface-inset);
+  border: none;
+  color: var(--color-accent);
+  padding: 6px 12px;
+  border-radius: var(--radius-tile);
+  cursor: pointer;
+  font-size: 0.8rem;
+}
