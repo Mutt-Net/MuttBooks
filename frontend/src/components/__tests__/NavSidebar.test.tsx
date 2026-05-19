@@ -2,8 +2,6 @@ import { render, screen, fireEvent } from '@testing-library/react'
 import { describe, it, expect, vi } from 'vitest'
 import { NavSidebar } from '../NavSidebar'
 
-type View = 'dashboard' | 'invoices' | 'expenses' | 'tax' | 'analytics'
-
 describe('NavSidebar', () => {
   it('renders all nav items', () => {
     render(<NavSidebar active="dashboard" onNavigate={vi.fn()} />)
